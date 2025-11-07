@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Інтерактивний Розклад Уроків</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>ІНТЕРАКТИВНИЙ РОЗКЛАД НАВЧАЛЬНИХ ЗАНЯТЬ
+     <h1> Вигодської спеціальної школи Івано Франківскої обласної ради
+  </header>
+
+  <div class="controls-container">
+    <div class="selector-group">
+      <h2>Вибір КЛАСУ:</h2>
+      <select id="class-selector">
+        <option value="">-- Оберіть клас --</option>
+      </select>
+    </div>
+
+    <div class="selector-group">
+      <h2>Вибір ВЧИТЕЛЯ:</h2>
+      <select id="teacher-selector">
+        <option value="">-- Оберіть вчителя --</option>
+      </select>
+    </div>
+  </div>
+
+  <div id="schedule-output" class="schedule-container">
+    <p class="placeholder-message">Оберіть клас або вчителя, щоб переглянути розклад.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,109 @@
+body {
+  font-family: "Arial", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f6fa07;
+  color: #333;
+}
+
+header {
+  background-color: #f28507; /* Темніший синій */
+  color: Black;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.controls-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 70px;
+  margin-bottom: 20px;
+  padding: 0 20px;
+}
+
+.selector-group h2 {
+  margin-top: 0;
+  font-size: 1.5em;
+  color: #0a0a0a;
+}
+
+select {
+  padding: 10px;
+  font-size: 1em;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 300px;
+  background-color: orange;
+  transition: border-color 0.3s;
+}
+
+select:focus {
+  border-color: #ff6f00;
+  outline: none;
+}
+
+.schedule-container {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f7ad36;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow-x: auto; /* Для адаптивності на малих екранах */
+}
+
+.placeholder-message {
+  text-align: center;
+  font-size: 1.2em;
+  color: #0a0a0a;
+  padding: 50px;
+}
+
+/* Стилі для таблиці розкладу */
+.timetable {
+  min-width: 800px; /* Забезпечення читабельності */
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.timetable th,
+.timetable td {
+  border: 1px solid #ddd;
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9em;
+}
+
+.timetable th {
+  background-color: #ff6f00;
+  color: Black;
+  text-transform: Black;
+  font-weight: bold;
+}
+
+.timetable tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.lesson-number {
+  font-weight: bold;
+  background-color: #eb8407;
+}
+
+.lesson-info {
+  font-weight: 700;
+  color: #333;
+  display: block; /* Забезпечує, що назва уроку буде зверху */
+  margin-bottom: 3px;
+}
+
+.teacher-info,
+.class-info {
+  font-size: 0.8em;
+  font-style: italic;
+  color: #0a0a0a;
+}
